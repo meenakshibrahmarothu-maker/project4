@@ -1,0 +1,59 @@
+<mvc:View
+controllerName="com.example.spacex.controller.Main"
+xmlns:mvc="sap.ui.core.mvc"
+xmlns="sap.m"
+displayBlock="true">
+
+
+<App>
+<Page title="SpaceX — Latest Launch">
+<content>
+<VBox class="sapUiSmallMargin">
+
+
+<!-- Live summary panel -->
+<Panel headerText="Latest launch (live)">
+<VBox class="sapUiSmallMargin" renderType="Bare">
+<HBox>
+<Label text="Name:" design="Bold" width="8rem" />
+<Text text="{/latestLaunch/name}" />
+</HBox>
+
+
+<HBox>
+<Label text="Rocket:" design="Bold" width="8rem" />
+<Text text="{/latestLaunch/rocket}" />
+</HBox>
+
+
+<HBox>
+<Label text="Date (UTC):" design="Bold" width="8rem" />
+<Text text="{path: '/latestLaunch/date_utc', formatter: '.formatDate'}" />
+</HBox>
+
+
+<HBox>
+<Label text="Success:" design="Bold" width="8rem" />
+<Text text="{path: '/latestLaunch/success', formatter: '.formatSuccess'}" />
+</HBox>
+
+
+<HBox>
+<Label text="Details:" design="Bold" width="8rem" />
+<Text text="{/latestLaunch/details}" wrapping="true" />
+</HBox>
+
+
+<Toolbar>
+<ToolbarSpacer />
+<Button icon="sap-icon://refresh" text="Refresh" press="onRefresh" />
+</Toolbar>
+</VBox>
+</Panel>
+
+
+</VBox>
+</content>
+</Page>
+</App>
+</mvc:View>

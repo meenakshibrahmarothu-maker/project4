@@ -1,0 +1,43 @@
+{
+"_version": "1.12.0",
+"sap.app": {
+"id": "com.example.spacex.latest",
+"type": "application",
+"i18n": "i18n/i18n.properties",
+"applicationVersion": {
+"version": "1.0.0"
+},
+"title": "SpaceX Latest Launch",
+"description": "Simple Fiori-style app that shows the latest SpaceX launch using JSON model and fetch()."
+},
+"sap.ui": {
+"technology": "UI5",
+"deviceTypes": {
+"desktop": true,
+"tablet": true,
+"phone": true
+}
+},
+"sap.ui5": {
+"rootView": {
+"viewName": "com.example.spacex.view.Main",
+"type": "XML",
+"async": true,
+"id": "app"
+},
+"models": {
+"": {
+"type": "sap.ui.model.json.JSONModel"
+},
+"i18n": {
+"type": "sap.ui.model.resource.ResourceModel",
+"settings": {
+"bundleName": "com.example.spacex.i18n.i18n"
+}
+}
+},
+"resources": {
+"css": []
+}
+}
+}

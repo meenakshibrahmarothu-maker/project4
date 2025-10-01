@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpaceX Launch Info - Fiori App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="fiori-app">
+    <h1>SpaceX Latest Launch</h1>
+
+    <div class="form-section">
+      <label>Launch Name: <input type="text" id="launchName"></label>
+      <label>Rocket: <input type="text" id="rocket"></label>
+      <label>Date: <input type="date" id="launchDate"></label>
+      <label>Success: 
+        <select id="success">
+          <option value="true">Success</option>
+          <option value="false">Failure</option>
+        </select>
+      </label>
+      <div class="buttons">
+        <button id="createBtn">Create</button>
+        <button id="updateBtn">Update</button>
+        <button id="deleteBtn">Delete</button>
+      </div>
+    </div>
+
+    <div class="launch-info">
+      <h2>Launch Details</h2>
+      <p><strong>Name:</strong> <span id="displayName">-</span></p>
+      <p><strong>Rocket:</strong> <span id="displayRocket">-</span></p>
+      <p><strong>Date:</strong> <span id="displayDate">-</span></p>
+      <p><strong>Success:</strong> <span id="displaySuccess">-</span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
